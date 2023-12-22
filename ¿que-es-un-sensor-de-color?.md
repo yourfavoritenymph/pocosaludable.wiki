@@ -1,0 +1,1 @@
+Los sensores de color reconocen los colores de la superficie y los objetos auto-luminosos. Estos sensores reconocen cada color en aplicaciones de tecnología de automatización, packaging médico, control de calidad, así como en tareas de pintura, etiquetado de superficies y técnicas de impresión entre otras.
